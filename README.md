@@ -1,6 +1,7 @@
 # Tarefa 4 - Parte 2: Captura de movimento com DeepMotion
 
-**Dupla:** Luiz Gustavo Ferreira Filho, Jorge Luís de Freitas Junior
+**Dupla:** Luiz Gustavo Ferreira Filho: 163943
+           Jorge Luís de Freitas Junior: 1641037
 
 ## O que foi feito
 Usamos o DeepMotion Animate 3D para gerar animações 3D a partir
